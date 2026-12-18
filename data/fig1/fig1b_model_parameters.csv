@@ -1,0 +1,12 @@
+# Figure 1b: parameters of the analytical kinetic model (dashed lines).
+# chi4_model(t) = rhobar * gamma^2 * f(t) * exp(-2 * gamma * rhobar * t),
+# with f(t) = 2 * tau * (t + tau * (exp(-t/tau) - 1)).
+# Evaluate on the time grid t of fig1b.csv for the same temperature.
+# Columns: T_over_J = temperature in units of J; rhobar = mean monopole density;
+# gamma = rate parameter; tau = density-fluctuation correlation time (simulation units).
+T_over_J,rhobar,gamma,tau
+0.222,7.384263780381945e-05,1.737603758673938,2340.7941047333884
+0.25,0.00020643089011863425,1.767566612662087,821.1315040263984
+0.294,0.0006929953748914931,1.7935023373124648,248.23396220317886
+0.333,0.001547707257306134,1.8540535985540403,108.76995346536961
+0.4,0.004242605274341725,1.775547289663649,39.93758157032667
